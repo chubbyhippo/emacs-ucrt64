@@ -1,6 +1,6 @@
 #!/bin/sh
 
 pacman -S --needed \
-mingw-w64-ucrt-x86_64-toolchain \
-mingw-w64-ucrt-x86_64-pkgconf \
-mingw-w64-ucrt-x86_64-libmupdf
+  mingw-w64-ucrt-x86_64-toolchain \
+  mingw-w64-ucrt-x86_64-pkgconf \
+  mingw-w64-ucrt-x86_64-libmupdf
