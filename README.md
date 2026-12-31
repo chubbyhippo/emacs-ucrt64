@@ -1,3 +1,6 @@
 ```shell
-curl -fsSL https://raw.githubusercontent.com/chubbyhippo/emacs-ucrt64/refs/heads/main/setup.sh | sh
+pacman -S --needed --noconfirm \
+  mingw-w64-ucrt-x86_64-toolchain \
+  mingw-w64-ucrt-x86_64-pkgconf \
+  mingw-w64-ucrt-x86_64-libmupdf
 ```
