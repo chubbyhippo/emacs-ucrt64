@@ -8,7 +8,6 @@ pacman -S --needed --noconfirm \
   mingw-w64-ucrt-x86_64-pkgconf \
   mingw-w64-ucrt-x86_64-ripgrep \
   mingw-w64-ucrt-x86_64-fd \
-  mingw-w64-ucrt-x86_64-go \
   mingw-w64-ucrt-x86_64-poppler \
   mingw-w64-ucrt-x86_64-libmupdf
 ```
