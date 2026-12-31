@@ -1,6 +1,7 @@
 ```shell
 pacman -S --needed --noconfirm \
   mingw-w64-ucrt-x86_64-toolchain \
+  mingw-w64-ucrt-x86_64-emacs \
   mingw-w64-ucrt-x86_64-pkgconf \
   mingw-w64-ucrt-x86_64-libmupdf
 ```
