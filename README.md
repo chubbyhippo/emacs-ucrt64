@@ -1,6 +1,7 @@
 ```shell
 pacman -S --needed --noconfirm \
   git \
+  make \
   mingw-w64-ucrt-x86_64-jq \
   mingw-w64-ucrt-x86_64-clang-tools-extra \
   mingw-w64-ucrt-x86_64-toolchain \
