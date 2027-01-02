@@ -15,6 +15,7 @@ pacman -S --needed --noconfirm \
   mingw-w64-ucrt-x86_64-ninja \
   mingw-w64-ucrt-x86_64-pkgconf \
   mingw-w64-ucrt-x86_64-poppler \
+  mingw-w64-ucrt-x86_64-python-lsp-server \
   mingw-w64-ucrt-x86_64-ripgrep \
   mingw-w64-ucrt-x86_64-toolchain 
 ```
