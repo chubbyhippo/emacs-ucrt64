@@ -10,6 +10,7 @@ pacman -S --needed --noconfirm \
   mingw-w64-ucrt-x86_64-fd \
   mingw-w64-ucrt-x86_64-ghostscript \
   mingw-w64-ucrt-x86_64-go \
+  mingw-w64-ucrt-x86_64-gnupg \
   mingw-w64-ucrt-x86_64-graphviz \
   mingw-w64-ucrt-x86_64-jq \
   mingw-w64-ucrt-x86_64-libmupdf \
