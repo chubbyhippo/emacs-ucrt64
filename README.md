@@ -19,6 +19,7 @@ pacman -S --needed --noconfirm \
   mingw-w64-ucrt-x86_64-poppler \
   mingw-w64-ucrt-x86_64-python-lsp-server \
   mingw-w64-ucrt-x86_64-ripgrep \
+  mingw-w64-ucrt-x86_64-rust \
   mingw-w64-ucrt-x86_64-rust-analyzer \
   mingw-w64-ucrt-x86_64-toolchain \
   mingw-w64-ucrt-x86_64-tree-sitter-c 
